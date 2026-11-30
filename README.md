@@ -1,4 +1,4 @@
-# osu!droid+ Plugin System
+# [osu!droid+](https://github.com/Larizzkk/osu-droid-plus) Plugin System
 
 Plugins are single `.lua` files executed by LuaJ 3.0.1 inside a restricted
 sandbox. They receive gameplay callbacks and can draw text, sprites and
